@@ -1,5 +1,14 @@
 # What's new
 
+## 0.50.0 — 28.11.2026
+
+- **Search by part of a name.** Don't remember the exact name? Ask the AI to find objects whose name contains a word: it gets a list with the class and synonym. Your own text in the Designer tree's search field is put back afterwards.
+- **Common modules and data processors.** The AI opens a common module, a data processor's object module and forms, and reads its attributes and forms.
+- **Launch the Designer from the base list.** Right-click a closed base → "Launch Designer".
+- **Sandbox toolbar as icons.** The buttons above the editor are now icons in one line with their names in tooltips; the move icon "⇤" comes first and points to the base list; its tooltip names the base and its path. A new "Paste" button puts the clipboard text at the cursor. The chat code button is now "← to sandbox". "Copy" shows a check mark.
+- **A base sandbox sees its windows.** The base sandbox chat again reads and edits that base's Designer windows.
+- **Extension objects.** Attributes of an extension's own document are read also when several extensions are open; when an object is not in the main configuration, the AI learns which extensions are open.
+
 ## 0.49.0 — 26.11.2026
 
 - **A sandbox for every base.** The selected base's block starts with "Sandbox" and its line count. Each base keeps its own sandbox code and dialogs, also after the Designer restarts. The common sandbox stays at the top of the sidebar.
