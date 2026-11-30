@@ -1,5 +1,14 @@
 # What's new
 
+## 0.51.0 — 30.11.2026
+
+- **The task board is a plan with steps.** A task opens into steps 1.1, 1.2…, a branch collapses, and the task status is derived from its steps. The AI splits the work into a task and its steps itself.
+- **The board slides out on the right.** The "☰ Task board" button under the dialog header opens and closes it; while it is open, the button is filled and shows ✕. Drag its edge to resize it up to half the window; the chat never gets narrower than 480 px. Esc closes the board.
+- **Rows like in the Assistant.** Rename right in the row; move tasks and steps from the ⠿ menu, which also holds the description and the tracker number. Tooltips show after a second and a half, not at once.
+- **Launch a base that is not in the list.** "▶ Launch a base…" under the base list: bases from the 1C list that are missing from the panel, or a base folder.
+- **Sign in to a base once.** Right-click a base → "Base sign-in…": the user name and password are kept on your machine and passed when the Designer starts; the AI never sees them. After saving, the base starts at once, and the list shows "🔑 user" under it.
+- **The editor loads in the theme colour.** No white flash; our logo spins while it loads.
+
 ## 0.50.0 — 28.11.2026
 
 - **Search by part of a name.** Don't remember the exact name? Ask the AI to find objects whose name contains a word: it gets a list with the class and synonym. Your own text in the Designer tree's search field is put back afterwards.
