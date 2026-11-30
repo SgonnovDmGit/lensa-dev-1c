@@ -13,7 +13,6 @@
 - **What the Query Console and 1C Assistant can do.** Metadata of the live infobase, queries, data, the event log, DCS, building external reports and data processors. A query from a module goes to the Query Console, and the result comes back to the dialog.
 - **A sandbox close to the configurator.** Autocompletion, the syntax assistant, code templates, formatting, query language and DCS modes.
 - **Development standards.** Search in the 1C development standards.
-- **The task board is a plan, not a list.** A task opens into its steps, a branch collapses, and the task status is derived from its steps.
 - **Subagents.** The model hands a step of the task to a subagent and continues with its result; you can see who is working on what and what it costs.
 - **Removing an extension.** When you ask and confirm, the AI deletes an extension.
 - **Reliability.** Automatic checks for everything that could damage a module, and an application log for sorting out problems.
