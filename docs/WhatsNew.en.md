@@ -1,5 +1,12 @@
 # What's new
 
+## 0.52.0 — 01.12.2026
+
+- **Tabular sections.** Ask the AI to create a tabular section of a catalog or document and to add attributes to it — string, number, date or boolean. It works in a borrowed object of an extension too. The AI saves only when you ask.
+- **Launch a base by its path.** The AI sees the bases from the 1C list and from the panel together with their paths and starts the Designer by path — of a file base or a server one, even if it is not in the 1C list.
+- **Lines around the chat.** Thin lines set off the dialog header, the input box and the board edge; the board slides out right from the header. The "✎" and "+" buttons in the header stand out more and light up on hover, like the sandbox buttons.
+- **Reading on a new base.** The AI again reads objects in the Designer of a new base whose windows have the default layout.
+
 ## 0.51.0 — 30.11.2026
 
 - **The task board is a plan with steps.** A task opens into steps 1.1, 1.2…, a branch collapses, and the task status is derived from its steps. The AI splits the work into a task and its steps itself.
