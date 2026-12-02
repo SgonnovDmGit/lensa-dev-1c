@@ -1,11 +1,18 @@
 # What's new
 
+## 0.53.0 — 02.12.2026
+
+- **A clearer dark editor.** Fold arrows and line numbers are visible on the dark background, `#Область` regions are orange, names are bright white, quoted text is yellow. Procedure and function names and their calls get their own colour in every theme: bright bold turquoise in the dark one, bold blue in the light and 1C ones.
+- **Sandbox ↔ project files.** The new ⇲ button next to the transfer buttons saves the sandbox text into the base's PROJECT FILES: type a name and press Enter. If a file with that name exists, you choose to replace it or save a copy. Back the other way: the "to sandbox" button in the file view puts the file text into the sandbox of its base.
+- **Live dialog picker.** The dialog name field and its ▾ light up with the accent colour under the mouse, the dialog list highlights the row under the cursor, and the items of the "+ ▾" menu light up too.
+- **Lines and borders.** The left panel is set off with lines like the chat. The borders of the task board, the left panel and the code column light up under the mouse and darken while you drag them.
+
 ## 0.52.0 — 01.12.2026
 
 - **Tabular sections.** Ask the AI to create a tabular section of a catalog or document and to add attributes to it — string, number, date or boolean. It works in a borrowed object of an extension too. The AI saves only when you ask.
 - **Launch a base by its path.** The AI sees the bases from the 1C list and from the panel together with their paths and starts the Designer by path — of a file base or a server one, even if it is not in the 1C list.
 - **Lines around the chat.** Thin lines set off the dialog header, the input box and the board edge; the board slides out right from the header. The "✎" and "+" buttons in the header stand out more and light up on hover, like the sandbox buttons.
-- **Reading on a new base.** The AI again reads objects in the Designer of a new base whose windows have the default layout.
+- **Reading on a new base.** The AI now reads objects also in the Designer of a new base whose windows have the default layout: such reads used to break off.
 
 ## 0.51.0 — 30.11.2026
 
