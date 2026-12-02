@@ -1,5 +1,10 @@
 # What's new
 
+## 0.54.0 — 02.12.2026
+
+- **Reference and composite types.** Ask the AI to add an attribute that refers to a catalog, document, enumeration or another object, or one of a composite type — say "string 25, number 10.2 or a reference to Counterparties". It works for object attributes, tabular-section attributes and in a borrowed object of an extension. The AI checks that 1C wrote exactly that type.
+- **Tabular sections are read more precisely.** Reading a tabular section right after adding its attribute no longer breaks off, and an object's structure no longer lists the attributes of an expanded tabular section as sections of their own.
+
 ## 0.53.0 — 02.12.2026
 
 - **A clearer dark editor.** Fold arrows and line numbers are visible on the dark background, `#Область` regions are orange, names are bright white, quoted text is yellow. Procedure and function names and their calls get their own colour in every theme: bright bold turquoise in the dark one, bold blue in the light and 1C ones.
