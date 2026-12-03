@@ -1,5 +1,12 @@
 # What's new
 
+## 0.55.0 — 03.12.2026
+
+- **Long 1C operations no longer break off.** When the Designer is busy or hangs, the operation waits for it instead of giving up on a clock. After 5 minutes the AI learns it is still running and it finishes in the background; its card shows how long it has run and whether 1C responds.
+- **Creating an extension leaves no dialog behind.** A left-over "New configuration extension" dialog is closed; one you have typed into is left alone.
+- **Sandbox editor.** "Fold all" and "Unfold all", an "Editor" settings tab; "Format" wraps long lines and puts one statement per line; an unclosed quote no longer colours the code below.
+- **BSL LS is on from the start** and installs itself; the dialog picker opens without a freeze.
+
 ## 0.54.0 — 02.12.2026
 
 - **Reference and composite types.** Ask the AI to add an attribute that refers to a catalog, document, enumeration or another object, or one of a composite type — say "string 25, number 10.2 or a reference to Counterparties". It works for object attributes, tabular-section attributes and in a borrowed object of an extension. The AI checks that 1C wrote exactly that type.
