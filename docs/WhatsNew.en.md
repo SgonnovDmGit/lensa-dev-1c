@@ -1,5 +1,13 @@
 # What's new
 
+## 0.56.0 — 07.12.2026
+
+- **A minimized Designer no longer gets in the way.** The AI restores it without taking your focus and minimizes it again afterwards. If it cannot restore it, the AI tells you why.
+- **New catalogs and documents.** Ask the AI to create a catalog or a document and it adds the object to the configuration under that name; if one with that name exists, it says so and creates nothing.
+- **Configuration repository.** The AI shows which objects are locked and by whom, locks an object, commits changes with a comment and updates the configuration from the repository. It never types the repository password: if 1C asks you to sign in, do it in the Designer. To learn who locked an object, the Designer may appear on screen for a couple of seconds.
+- **The AI waits for long operations.** When a 1C operation runs longer than 5 minutes, the AI can wait for its result instead of starting over.
+- **Composite types in full.** The AI sees every type a composite attribute consists of.
+
 ## 0.55.0 — 03.12.2026
 
 - **Long 1C operations no longer break off.** When the Designer is busy or hangs, the operation waits for it instead of giving up on a clock. After 5 minutes the AI learns it is still running and it finishes in the background; its card shows how long it has run and whether 1C responds.
