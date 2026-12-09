@@ -1,5 +1,10 @@
 # What's new
 
+## 0.59.0 — 09.12.2026
+
+- **Extensions work like the main configuration.** The AI creates forms in an extension, opens and edits an extension's common modules and data processors, reads the tabular sections of borrowed objects and finds an extension's objects by part of the name.
+- **A clear answer when an extension is not applied.** If 1C cannot apply an extension after the database update, the AI closes its window and says which extension and why; the list stays in the "Check of applicability" panel.
+
 ## 0.58.0 — 09.12.2026
 
 - **The AI creates forms.** Ask for an item, list or choice form of a catalog or a document, or a data processor form, and the AI adds it through the form wizard under the name you want. It becomes the main form only if you ask for that. If a form with that name exists, the AI says so and creates nothing.
