@@ -1,5 +1,13 @@
 # What's new
 
+## 0.57.0 — 08.12.2026
+
+- **A "Problems" panel under the code.** Errors, warnings and notes are counted separately, errors come first and in red. Rows can be selected and copied, and a click takes you to the place in the code. Parse errors are short: "A statement is expected", "EndProcedure is expected". The panel opens by its arrow or by "Check locally".
+- **Checking does not get in your way.** While you type, an unfinished line is not underlined: the check runs after 30 seconds without keystrokes, or at once on "Check locally".
+- **Less noise from the checker.** Spelling and style notes are off by default — turn them on in the new settings tab "Syntax check".
+- **The AI formats the sandbox** with the same rules as the "Format" button — the whole module or selected lines.
+- **Formatting marks** — a checkbox in the "Editor" settings tab: spaces, tabs and characters that should be replaced become visible.
+
 ## 0.56.0 — 07.12.2026
 
 - **A minimized Designer no longer gets in the way.** The AI restores it without taking your focus and minimizes it again afterwards. If it cannot restore it, the AI tells you why.
