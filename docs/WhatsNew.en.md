@@ -1,5 +1,10 @@
 # What's new
 
+## 0.58.0 — 09.12.2026
+
+- **The AI creates forms.** Ask for an item, list or choice form of a catalog or a document, or a data processor form, and the AI adds it through the form wizard under the name you want. It becomes the main form only if you ask for that. If a form with that name exists, the AI says so and creates nothing.
+- **Form modules within reach.** The AI finds and edits a form's module even when several forms are open in the Designer.
+
 ## 0.57.0 — 08.12.2026
 
 - **A "Problems" panel under the code.** Errors, warnings and notes are counted separately, errors come first and in red. Rows can be selected and copied, and a click takes you to the place in the code. Parse errors are short: "A statement is expected", "EndProcedure is expected". The panel opens by its arrow or by "Check locally".
