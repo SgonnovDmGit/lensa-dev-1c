@@ -1,5 +1,13 @@
 # What's new
 
+## 0.60.0 — 10.12.2026
+
+- **An extension for the whole task.** Ask, for example, to block posting a sale when the customer has an overdue debt — the AI creates an extension, borrows the document, writes and checks the handler, saves the extension and updates the infobase. The new extension works in 1C:Enterprise right away: the AI clears its «Safe mode» and «Dangerous action protection».
+- **The main form in an extension.** The AI sees which form of an extension is the main one and, after creating a form, says whether it became the main one.
+- **The configurator has just opened — the AI already works.** If the configuration is not open in the configurator yet, the AI opens it itself. A one-letter search on a large configuration answers honestly: what it found and whether it went through everything.
+- **Update with one consent.** Agree to download and install — the program downloads, installs and restarts by itself. The update window is the same size as «What's new» and can be resized.
+- **Usage history without noise.** Automatic dialog titles no longer show up in the usage history.
+
 ## 0.59.0 — 09.12.2026
 
 - **Extensions work like the main configuration.** The AI creates forms in an extension, opens and edits an extension's common modules and data processors, reads the tabular sections of borrowed objects and finds an extension's objects by part of the name.
