@@ -1,5 +1,15 @@
 # What's new
 
+## 0.61.0 — 14.12.2026
+
+- **The AI keeps the window it opened.** After opening a module, the AI reads and edits it right away, even when the configurator is minimized.
+- **Less spent on large modules.** A module over 1000 lines reaches the AI as a map of procedures, and it reads only the procedures it needs — the context is not filled with the whole module.
+- **One button while the AI answers.** Empty field — «■» to stop; text typed — «↑» to add it to the current turn. Esc in the field stops the answer too.
+- **If the AI goes quiet.** When the AI ends a turn without an answer, the feed shows «The model stopped without an answer.» with a «Continue» button.
+- **Extensions are created more reliably.** Creating an extension no longer fails when it comes right after another configurator operation.
+- **The turn caption is readable.** The text on the amber turn chip is noticeably darker.
+- Fixed the bugs that were found.
+
 ## 0.60.0 — 10.12.2026
 
 - **An extension for the whole task.** Ask, for example, to block posting a sale when the customer has an overdue debt — the AI creates an extension, borrows the document, writes and checks the handler, saves the extension and updates the infobase. The new extension works in 1C:Enterprise right away: the AI clears its «Safe mode» and «Dangerous action protection».
