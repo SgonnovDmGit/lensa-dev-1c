@@ -1,5 +1,14 @@
 # What's new
 
+## 0.62.0 — 15.12.2026
+
+- **You see how the search goes.** While the AI looks for objects by part of a name, the tool card shows which section it walks and how many it has found. The first search answers in full and faster.
+- **Creating an extension can be cancelled.** «Stop» before the creation is confirmed cancels it and closes the 1C window; after the confirmation the creation is finished.
+- **The AI borrows what it needs.** When an attribute in an extension needs an object of the main configuration, the AI borrows it and tries again, and it states the reason of a refusal as 1C gave it.
+- **Windows are named at once.** A module the AI opened shows up in the window list with its name right away, and it opens faster.
+- **Large monitors and 150–200 % scale.** Attributes, borrowing, code writes and new extensions work in a configurator with a large scale and a narrow tree pane, and code writes also work when a remote desktop holds the clipboard.
+- Fixed the bugs that were found.
+
 ## 0.61.0 — 14.12.2026
 
 - **The AI keeps the window it opened.** After opening a module, the AI reads and edits it right away, even when the configurator is minimized.
