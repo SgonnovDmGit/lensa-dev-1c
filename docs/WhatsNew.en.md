@@ -1,5 +1,9 @@
 # What's new
 
+## 0.63.1 — 16.12.2026
+
+- Fixed the bugs that were found.
+
 ## 0.63.0 — 16.12.2026
 
 - **Agent memory.** Settings get a «Memory» tab: the agent can remember what matters about you and your bases across dialogs. There you also pick the notes language, see the profile and open «My notes», where any note or the whole memory can be erased. The tab appears once the server enables memory for Developer.
