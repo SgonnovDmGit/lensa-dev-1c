@@ -1,5 +1,13 @@
 # What's new
 
+## 0.63.0 — 16.12.2026
+
+- **Agent memory.** Settings get a «Memory» tab: the agent can remember what matters about you and your bases across dialogs. There you also pick the notes language, see the profile and open «My notes», where any note or the whole memory can be erased. The tab appears once the server enables memory for Developer.
+- **Window zoom.** Ctrl+mouse wheel, Ctrl+plus and Ctrl+minus zoom the main window, help and the update window from 80 to 200 %, Ctrl+0 returns to 100 %. Each window keeps its own zoom.
+- **Mask search finishes sooner.** The tree walk stops once every section that can hold a match has been passed.
+- **Hover is visible.** «Send» and the mode button under the input react to the mouse.
+- Fixed the bugs that were found.
+
 ## 0.62.0 — 15.12.2026
 
 - **You see how the search goes.** While the AI looks for objects by part of a name, the tool card shows which section it walks and how many it has found. The first search answers in full and faster.
