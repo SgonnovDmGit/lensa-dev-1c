@@ -1,5 +1,13 @@
 # What's new
 
+## 0.64.0 — 17.12.2026
+
+- **Registers.** The agent finds information and accumulation registers by mask and reads their composition — dimensions, resources and attributes, register kind, periodicity and write mode — and any field with its type, composite ones included. Extension registers too.
+- **Constants.** The agent creates a constant of the needed type in the configuration or in an extension.
+- **Large modules in pages.** The procedure map of a huge module opens 100 procedures at a time and can be filtered by part of a name.
+- **Launching 1C:Enterprise.** The agent launches Enterprise for the base it works with and says what 1C showed: the main window, sign-in, a warning or a message.
+- Fixed the bugs that were found.
+
 ## 0.63.1 — 16.12.2026
 
 - Fixed the bugs that were found.
