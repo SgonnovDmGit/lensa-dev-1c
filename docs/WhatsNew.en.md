@@ -1,5 +1,11 @@
 # What's new
 
+## 0.65.0 — 20.12.2026
+
+- **Context compaction is visible.** While compaction runs, the chat shows its own line with a timer. A finished compaction is a one-line card: how much was compacted and by what percentage; a click opens the full summary, earlier messages can be shown.
+- **A development task follows a plan.** The agent saves a spec, proposes the steps and asks «Shall we do it this way?» once; a simple change is made at once.
+- Fixed the bugs that were found.
+
 ## 0.64.0 — 17.12.2026
 
 - **Registers.** The agent finds information and accumulation registers by mask and reads their composition — dimensions, resources and attributes, register kind, periodicity and write mode — and any field with its type, composite ones included. Extension registers too.
