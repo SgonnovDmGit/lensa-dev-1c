@@ -6,9 +6,13 @@
 
 # LenSa Dev 1C
 
-**Vibe coding in 1C**: an AI agent works inside the Configurator — it sees open windows, reads
-modules, edits code and checks it with the platform's own module check, instead of just advising
-in a chat or working through XML dumps.
+**Vibe coding in 1C. Ask AI to make changes right inside the Configurator.**
+
+Describe what you want to change. LenSa finds the object it needs, looks at its attributes,
+tabular sections and forms. Then it makes the changes in the configuration itself: adds an
+attribute, creates a form or edits a module, and checks the code with 1C tools.
+
+**LenSa Dev 1C — an environment for AI-native 1C development.**
 
 [Русская версия](README.md)
 
