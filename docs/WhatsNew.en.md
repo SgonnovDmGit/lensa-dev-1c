@@ -1,5 +1,9 @@
 # What's new
 
+## 0.65.1 — 21.12.2026
+
+- Fixed the bugs that were found.
+
 ## 0.65.0 — 20.12.2026
 
 - **Context compaction is visible.** While compaction runs, the chat shows its own line with a timer. A finished compaction is a one-line card: how much was compacted and by what percentage; a click opens the full summary, earlier messages can be shown.
