@@ -1,5 +1,9 @@
 # What's new
 
+## 0.65.2 — 22.12.2026
+
+- Fixed the bugs that were found.
+
 ## 0.65.1 — 21.12.2026
 
 - Fixed the bugs that were found.
