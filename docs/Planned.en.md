@@ -2,10 +2,8 @@
 
 ## Next
 
-- **The AI's memory.** The AI remembers what matters about you between dialogs; what it remembers is on a screen of its own, you can erase it and turn memory off.
+- **Development skills.** The AI handles 1C tasks with more confidence: plan, edit, check.
 - **Removing an extension.** When you ask and confirm, the AI deletes an extension.
-- **Window zoom.** The update and help windows can be zoomed in and out.
-- **A check in 1C:Enterprise.** The AI opens the infobase in 1C:Enterprise mode to check a change at work; you sign in and answer security warnings yourself.
 
 ## Later
 
