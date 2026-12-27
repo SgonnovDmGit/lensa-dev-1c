@@ -1,5 +1,11 @@
 # What's new
 
+## 0.66.0 — 26.12.2026
+
+- **The price of a long request.** Point at a model in the list: if a long request to it costs more, the hint says from what size and how many times more.
+- **Reading constants.** The agent reads the type, synonym and comment of a constant — in the configuration and in an extension.
+- Fixed the bugs that were found.
+
 ## 0.65.2 — 22.12.2026
 
 - Fixed the bugs that were found.
