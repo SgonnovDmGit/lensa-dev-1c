@@ -1,5 +1,11 @@
 # What's new
 
+## 0.67.0 — 28.12.2026
+
+- **Removing an extension.** Ask the agent to delete an extension: it asks you to confirm on a card and deletes it itself. The «Trust» mode is required.
+- **Development skills.** The agent writes code in extensions and external data processors with more confidence: plan, edit, module check.
+- Fixed the bugs that were found.
+
 ## 0.66.0 — 26.12.2026
 
 - **The price of a long request.** Point at a model in the list: if a long request to it costs more, the hint says from what size and how many times more.
