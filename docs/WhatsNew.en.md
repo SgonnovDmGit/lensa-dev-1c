@@ -1,5 +1,11 @@
 # What's new
 
+## 0.70.0 — 29.12.2026
+
+- **Attribute types at once.** Ask about a catalog, a document or a register: the agent sees the types of the fields, not only their names. On a large infobase the first answer may take 10–15 seconds longer.
+- **Extension objects as a whole.** The agent reads the attributes, tabular sections and forms of an extension's object, including one it has just created.
+- Fixed the bugs that were found.
+
 ## 0.69.0 — 28.12.2026
 
 - **Debugging from the chat.** Ask the agent to find an error with the debugger: it sets a breakpoint, starts debugging, steps through the code and says where the program stopped. The «Trust» mode is required.
