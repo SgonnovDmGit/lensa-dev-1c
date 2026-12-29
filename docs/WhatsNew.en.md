@@ -1,5 +1,12 @@
 # What's new
 
+## 0.68.0 — 28.12.2026
+
+- **The whole configuration in a few seconds.** Ask what catalogs, reports or enumerations there are: the agent sees objects of every kind and finds them by name and by synonym. The Designer windows do not move. The switch is «Settings → AI settings → Read the configuration structure quickly».
+- **An object as a whole.** The agent reads all attributes, forms and templates of an object, not only the visible part of a list.
+- **New attribute types.** The agent can set «Any reference», a reference to any catalog or document, a defined type and a characteristic.
+- Fixed the bugs that were found.
+
 ## 0.67.0 — 28.12.2026
 
 - **Removing an extension.** Ask the agent to delete an extension: it asks you to confirm on a card and deletes it itself. The «Trust» mode is required.
