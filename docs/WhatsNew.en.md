@@ -1,5 +1,12 @@
 # What's new
 
+## 0.69.0 — 28.12.2026
+
+- **Debugging from the chat.** Ask the agent to find an error with the debugger: it sets a breakpoint, starts debugging, steps through the code and says where the program stopped. The «Trust» mode is required.
+- **New objects without a subsystem.** The agent saves the configuration even when 1C warns that an object is not in any subsystem, and names that object.
+- **Updating the database and the mobile client.** If 1C warns that the mobile client will stop working, the agent asks you on a card and remembers your consent for that infobase. You can reset it in «Settings → AI settings».
+- Fixed the bugs that were found.
+
 ## 0.68.0 — 28.12.2026
 
 - **The whole configuration in a few seconds.** Ask what catalogs, reports or enumerations there are: the agent sees objects of every kind and finds them by name and by synonym. The Designer windows do not move. The switch is «Settings → AI settings → Read the configuration structure quickly».
