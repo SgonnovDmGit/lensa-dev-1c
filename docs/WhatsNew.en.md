@@ -1,5 +1,11 @@
 # What's new
 
+## 0.70.1 — 31.12.2026
+
+- **The connection drops, the work goes on.** The agent repeats the request itself and continues from the same place.
+- **Changes work in 1C:Enterprise at once.** Updating the database is the last step of the agent's plan: agree to the plan, and the agent does it.
+- Fixed the bugs that were found.
+
 ## 0.70.0 — 29.12.2026
 
 - **Attribute types at once.** Ask about a catalog, a document or a register: the agent sees the types of the fields, not only their names. On a large infobase the first answer may take 10–15 seconds longer.
