@@ -2,7 +2,7 @@
 
 ## Next
 
-- **The cause of an error while debugging.** The AI reads variable values and the call stack where the program stopped.
+- **Roles and attribute types.** The AI creates a role and sets its rights, and changes the type of an existing attribute.
 - **Spending over a period.** Charts by model and totals for the time you choose.
 - **Not remembering the key.** Working on someone else's computer, clear «Remember key», and the key does not stay there after you close the program.
 - **The «Control» mode.** Every write to 1C waits for your confirmation.
